@@ -7,12 +7,13 @@ Weeks are saved at /assets/data/weeks/[weekname].json - With this info, we can s
 # Make a new week
 Now, we actually need to make a week. Since there are no editors or anything of that type yet, we'll have to make do with a *template*. Luckily, Unholy Engine comes with tons of weeks you can use as a template. We'll be using test.json for this.
 
-Make sure to copy the JSON for the week, and remake it to whatever you want.
+Make sure to copy the JSON for the week, and remake it to whatever you want -- Remember, the name of the file will be the name of the image asset for your week name if you do create one. Add it to /assets/images/story_mode/weeks.
 
 # Modify your newly created week
 Now that we made our week, we want to add our own stuff to it.
 <img width="482" height="412" alt="image" src="https://github.com/user-attachments/assets/b5203529-aff9-41aa-bad2-fec96fb8f60f" />
-To add whatever we want, we just need to edit the information in this file. If you don't know how to modify files like these I'd suggest learning so if you haven't by now.
+
+To add whatever we want, we just need to edit the information in this file. If you don't know how to modify files like these I'd suggest learning so if you haven't by now. For this example, I'll make an Eddsworld themed week, but you can make your week about anything.
 
 "But, what do these things do??!"
 
@@ -30,7 +31,7 @@ storyName - The title of your week that appears in the top right corner. I'll re
 
 weekBefore - The week that comes before this. I'll remove this for now.
 
-weekName - Possibly related to the week image that displays on the menu, or backend/freeplay related.
+weekName - Possibly backend/freeplay related.
 
 startUnlocked - A boolean (true or false) checking if the week should come unlocked or if you must beat the weekBefore to play the week.
 
@@ -45,4 +46,9 @@ hideFreeplay - If the week should be hidden from Freeplay
 
 Now that we configured everything to our liking, it's time to test ingame.
 
-note to self finish tmrw
+<img width="1265" height="713" alt="image" src="https://github.com/user-attachments/assets/9a32da57-7712-45db-9850-6f8b8e586b76" />
+<img width="1276" height="649" alt="image" src="https://github.com/user-attachments/assets/7c615a32-8473-4246-aa51-195ce0664ca5" />
+
+<img width="519" height="373" alt="image" src="https://github.com/user-attachments/assets/26327ed9-1c3d-45d8-94ba-c0bcfa10c5fb" />
+
+Wow, it worked perfectly! Playtesting ingame, it also works fine enough as expected.
